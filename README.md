@@ -233,27 +233,49 @@ I turn complex business requirements into secure, scalable platforms—from the 
 
 ---
 
+
 <a name="github"></a>
 ## 📊 Open source & GitHub
 
 <p align="center">
-  <a href="https://github.com/eslamabdelbasset1?tab=followers"><img src="https://img.shields.io/github/followers/eslamabdelbasset1?style=flat-square&amp;label=Followers&amp;color=026BFF&amp;labelColor=121826" alt="GitHub followers" /></a>
-  <a href="https://github.com/eslamabdelbasset1?tab=repositories"><img src="https://img.shields.io/github/stars/eslamabdelbasset1?style=flat-square&amp;label=Stars&amp;color=026BFF&amp;labelColor=121826" alt="GitHub stars" /></a>
+  <a href="https://github.com/eslamabdelbasset1">
+    <img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+  <a href="https://github.com/eslamabdelbasset1?tab=repositories">
+    <img src="https://img.shields.io/badge/Public_Repositories-Explore-026BFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/eslamabdelbasset1"><img src="https://github-readme-stats.vercel.app/api?username=eslamabdelbasset1&amp;bg_color=0A0D14&amp;title_color=60A5FA&amp;text_color=94A3B8&amp;icon_color=026BFF&amp;border_color=26324A&amp;border_radius=12&amp;card_width=440&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;custom_title=Public+GitHub+contributions" alt="Public GitHub contributions" /></a>
+  <img src="https://img.shields.io/github/followers/eslamabdelbasset1?style=for-the-badge&label=Followers&color=026BFF&labelColor=0A0D14" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/repos/eslamabdelbasset1?style=for-the-badge&label=Public%20Repositories&color=026BFF&labelColor=0A0D14" alt="Public Repositories" />
+</p>
+
+### Explore my work
+
+<p align="center">
+  <a href="https://github.com/eslamabdelbasset1?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore_my_projects-60A5FA?style=flat-square&logo=github" alt="Explore repositories" />
+  </a>
+  <a href="https://github.com/eslamabdelbasset1?tab=stars">
+    <img src="https://img.shields.io/badge/Stars-Favorite_projects-60A5FA?style=flat-square&logo=github" alt="Starred repositories" />
+  </a>
+  <a href="https://github.com/eslamabdelbasset1">
+    <img src="https://img.shields.io/badge/Contributions-View_activity-60A5FA?style=flat-square&logo=github" alt="Contribution activity" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/eslamabdelbasset1?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslamabdelbasset1&amp;bg_color=0A0D14&amp;title_color=60A5FA&amp;text_color=94A3B8&amp;icon_color=026BFF&amp;border_color=26324A&amp;border_radius=12&amp;card_width=440&amp;layout=normal&amp;langs_count=6&amp;custom_title=Repository+languages" alt="Public repository language distribution" /></a>
+  <b>Building scalable backends, enterprise systems, and open-source projects.</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/eslamabdelbasset1?tab=repositories"><b>Explore repositories →</b></a> · <a href="https://github.com/eslamabdelbasset1"><b>Contribution history →</b></a>
+  <a href="https://github.com/eslamabdelbasset1">
+    Explore my GitHub profile →
+  </a>
 </p>
 
-<sub>Cards use cached public GitHub data and depend on an external service. Client work in private repositories is not fully represented. Repository languages describe code volume, not proficiency.</sub>
+<sub>GitHub profile metrics are provided by Shields.io. Repository activity and contributions can be explored directly through GitHub.</sub>
 
 ---
 
